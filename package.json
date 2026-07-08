@@ -1,0 +1,44 @@
+{
+  "name": "@ai-native-solutions/mesh-89-tracker-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP proxy for the mesh-89-tracker SDK · /identity · /offer · /answer · /peers · Dockerfile + docker-compose included.",
+  "main": "./src/index.js",
+  "bin": {
+    "mesh-89-tracker-api": "./src/index.js"
+  },
+  "files": ["src/", "Dockerfile", "docker-compose.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js",
+    "docker:build": "docker build -t mesh-89-tracker-api .",
+    "docker:up": "docker compose up -d"
+  },
+  "keywords": [
+    "mesh-89-tracker",
+    "api",
+    "webrtc",
+    "ed25519",
+    "http",
+    "sovereign",
+    "ai-native-solutions"
+  ],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/mesh-89-tracker-api.git"
+  },
+  "homepage": "https://github.com/sjgant80-hub/mesh-89-tracker-api#readme",
+  "bugs": {
+    "url": "https://github.com/sjgant80-hub/mesh-89-tracker-api/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@ai-native-solutions/mesh-89-tracker-sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
