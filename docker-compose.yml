@@ -1,15 +1,8 @@
 services:
   mesh-89-tracker-api:
     build: .
-    image: mesh-89-tracker-api:1.0.0
-    container_name: mesh-89-tracker-api
-    restart: unless-stopped
     ports:
-      - "8089:8089"
+      - "3000:3000"
     environment:
-      - PORT=8089
-    healthcheck:
-      test: ["CMD", "wget", "-qO-", "http://localhost:8089/health"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
+      PORT: "3000"
+    restart: unless-stopped
